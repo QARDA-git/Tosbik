@@ -4,6 +4,8 @@
 
 Tamamen **C# (.NET 8 WPF)** ile geliştirilmiştir; harici tarayıcı motoru veya ağır bağımlılık gerektirmez.
 
+---
+
 <p align="center">
   <img src="assets/tosbik.gif" alt="Tosbik" width="404" />
 </p>
