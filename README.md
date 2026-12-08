@@ -4,6 +4,8 @@
 
 Tamamen **C# (.NET 8 WPF)** ile geliştirilmiştir; harici tarayıcı motoru veya ağır bağımlılık gerektirmez.
 
+![Tosbik Demo](assets/tosbik-demo.gif)
+
 ---
 
 ## ✨ Öne Çıkan Özellikler
