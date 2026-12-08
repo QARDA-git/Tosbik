@@ -6,9 +6,7 @@ Tamamen **C# (.NET 8 WPF)** ile geliştirilmiştir; harici tarayıcı motoru vey
 
 ---
 
-<p align="center">
-  <img src="assets/tosbik.gif" alt="Tosbik" width="404" />
-</p>
+<img width="404" height="228" alt="tosbik" src="https://github.com/user-attachments/assets/7b420955-fa10-41c1-b3e3-88388298241c" />
 
 ---
 
